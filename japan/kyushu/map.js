@@ -57,7 +57,7 @@ function lodgingRow(h,i){
 function stayNote(i){
  const notes=[
  '숙소에서 받은 체크인 코드를 미리 확인하세요. '+link('https://hpdsp.jp/resortstay-tsurumi/news/198145','체크인 안내 ↗'),
- '석식과 다음 날 조식 포함','', '다음 날 조식 포함',
+ '석식과 다음 날 조식 포함','다이칸보는 일요일로 이동했어요. 히타에서 ANNEX·오야마댐 관광 후 숙소로 바로 이동하세요.', '다음 날 조식 포함 · 09:00경 출발 권장. 다이칸보 → 구사센리 → 아소산. 겨울타이어 필수, 결빙·안개·통제 시 전망대와 산 정상은 건너뛰세요. '+link('https://www.pref.kumamoto.jp/site/kenhoku/8335.html','도로 상황')+' · '+link('https://www.aso-volcano.jp/','화구 통제'),
  '호텔 전용 주차장 없음 · 에코로파크 하카타구 스미요시 제3<br>'+link(trip.lotDirections,'주차장 길찾기 ↗')+'　'+link(trip.otherLot,'만차 시 대체 주차장 ↗'),
  '호텔 전용 주차장 없음 · 에코로파크 아사노 제3에서 도보 약 7분<br>'+link('https://www.google.com/maps/search/?api=1&query=エコロパーク北九州浅野第3','주차장 지도 ↗')+'　'+link('https://www.google.com/maps/search/?api=1&query=タイムズ小倉駅新幹線口','타임즈 고쿠라역 신칸센 출구 ↗'),
  '오전에는 주유와 렌터카 반납, 공항 셔틀 이동 시간을 확보하세요.']
